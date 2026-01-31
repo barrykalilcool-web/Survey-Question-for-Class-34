@@ -1,0 +1,46 @@
+/* style.css */
+
+body {
+  font-family: Arial, sans-serif; /* Fallback font family */
+  text-align: center; /* Center-align text */
+  margin: 0; /* Remove default margin */
+  background-color: #FADADD; /* Light pink */
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+#image-container img {
+  max-width: 320px;
+  width: 70vw;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+#question {
+  font-family: 'Sacramento', cursive;
+  font-size: 52px;
+}
+
+#options {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 26px;
+  font-family: 'Sacramento', cursive;
+  background-color: #FB607F;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+}
